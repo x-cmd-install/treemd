@@ -37,7 +37,7 @@ Total: **30,583** lines of code across **80** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 739 · **Forks**: 31 · **Open issues**: 45 · **Contributors**: 15
+- **Stars**: 737 · **Forks**: 31 · **Open issues**: 45 · **Contributors**: 15
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **30,583** lines of code across **80** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 8 | 0 | 1 | 0 | 10 |
-| last60d | 2026-09-29 | 2 | 10 | 0 | 2 | 0 | 13 |
-| 90d | 2026-08-30 | 7 | 15 | 0 | 5 | 0 | 26 |
-| last180d | 2026-06-01 | 10 | 29 | 0 | 12 | 0 | 62 |
-| 360d | 2025-12-03 | 26 | 40 | 0 | 38 | 0 | 220 |
-| last720d | 2024-12-08 | 44 | 48 | 0 | 45 | 0 | 361 |
+| 30d | 2026-10-30 | 1 | 7 | 0 | 1 | 0 | 8 |
+| last60d | 2026-09-30 | 2 | 10 | 0 | 2 | 0 | 12 |
+| 90d | 2026-08-31 | 7 | 15 | 0 | 5 | 0 | 26 |
+| last180d | 2026-06-02 | 10 | 28 | 0 | 12 | 0 | 59 |
+| 360d | 2025-12-04 | 25 | 40 | 0 | 28 | 0 | 178 |
+| last720d | 2024-12-09 | 44 | 48 | 0 | 45 | 0 | 361 |
 
 ## Release assets
 
@@ -74,6 +74,16 @@ Total: **30,583** lines of code across **80** files in the top 5 languages.
 | [treemd-x86_64-unknown-linux-musl.sha256](https://github.com/Epistates/treemd/releases/download/v0.11.0/treemd-x86_64-unknown-linux-musl.sha256) | 99 B | `native/linux/x64/musl` |
 | [treemd-x86_64-unknown-linux-musl.tar.gz](https://github.com/Epistates/treemd/releases/download/v0.11.0/treemd-x86_64-unknown-linux-musl.tar.gz) | 5.4 MiB | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **14** distros on [repology.org](https://repology.org/project/treemd). **3** are ✅ on the latest upstream release, **10** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.10.0` | ⚠️ outdated |
+| Homebrew | `0.11.0` | ✅ latest |
+| Nix unstable | `0.11.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for treemd lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `treemd` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -83,4 +93,4 @@ Install metadata for treemd lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:43:31Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:19:08Z._
