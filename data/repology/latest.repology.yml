@@ -1,3 +1,15 @@
+- repo: pkgsrc_2026_3
+  srcname: textproc/treemd
+  binname: treemd
+  visiblename: textproc/treemd
+  version: 0.9.1
+  origversion: null
+  status: outdated
+  summary: TUI/CLI markdown navigator with tree-based structural navigation
+  maintainers:
+    - pin@netbsd.org
+  categories:
+    - textproc
 - repo: arch
   subrepo: extra
   srcname: treemd
@@ -93,9 +105,9 @@
 - repo: nix_unstable
   srcname: treemd
   visiblename: treemd
-  version: 0.10.0
+  version: 0.11.0
   origversion: null
-  status: outdated
+  status: newest
   summary: TUI/CLI markdown navigator with tree-based structural navigation
   maintainers:
     - yiyu@yiyuzhou.io
@@ -117,18 +129,6 @@
   binname: treemd
   visiblename: textproc/treemd
   version: 0.5.12
-  origversion: null
-  status: outdated
-  summary: TUI/CLI markdown navigator with tree-based structural navigation
-  maintainers:
-    - pin@netbsd.org
-  categories:
-    - textproc
-- repo: pkgsrc_2026_3
-  srcname: textproc/treemd
-  binname: treemd
-  visiblename: textproc/treemd
-  version: 0.9.1
   origversion: null
   status: outdated
   summary: TUI/CLI markdown navigator with tree-based structural navigation
