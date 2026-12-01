@@ -2,7 +2,7 @@
 
 [English version](./README.md)
 
-A (TUI/CLI) markdown navigator with tree-based structural navigation.
+A terminal markdown viewer. Browse a document by its outline in the TUI, or query its sections from the CLI with a jq-like language.
 
 [![x-cmd/install — treemd Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/treemd.svg?lang=zh)](https://x-cmd.com/install/treemd)
 
@@ -37,7 +37,7 @@ x install treemd
 
 ## 流行度
 
-- **Star**: 737 · **Fork**: 31 · **开放 issue**: 45 · **贡献者**: 15
+- **Star**: 739 · **Fork**: 31 · **开放 issue**: 45 · **贡献者**: 15
 
 ## 累计统计
 
@@ -47,12 +47,12 @@ x install treemd
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 2 | 11 | 0 | 1 | 0 | 57 |
-| last60d | 2026-10-01 | 3 | 14 | 0 | 2 | 0 | 61 |
-| 90d | 2026-09-01 | 8 | 19 | 0 | 5 | 0 | 75 |
-| last180d | 2026-06-03 | 11 | 31 | 0 | 12 | 0 | 108 |
-| 360d | 2025-12-05 | 25 | 44 | 0 | 28 | 0 | 227 |
-| last720d | 2024-12-10 | 45 | 52 | 0 | 45 | 0 | 414 |
+| 30d | 2026-11-01 | 2 | 11 | 0 | 1 | 0 | 57 |
+| last60d | 2026-10-02 | 3 | 14 | 0 | 2 | 0 | 61 |
+| 90d | 2026-09-02 | 8 | 18 | 0 | 5 | 0 | 75 |
+| last180d | 2026-06-04 | 11 | 31 | 0 | 12 | 0 | 108 |
+| 360d | 2025-12-06 | 25 | 44 | 0 | 28 | 0 | 227 |
+| last720d | 2024-12-11 | 45 | 52 | 0 | 45 | 0 | 414 |
 
 ## Release 资产
 
@@ -83,4 +83,4 @@ treemd 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T08:50:27Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T18:25:08Z._

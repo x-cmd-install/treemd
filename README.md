@@ -2,7 +2,7 @@
 
 [中文版本](./README.cn.md)
 
-A (TUI/CLI) markdown navigator with tree-based structural navigation.
+A terminal markdown viewer. Browse a document by its outline in the TUI, or query its sections from the CLI with a jq-like language.
 
 [![x-cmd/install — treemd Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/treemd.svg)](https://x-cmd.com/install/treemd)
 
@@ -37,7 +37,7 @@ Total: **35,007** lines of code across **81** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 737 · **Forks**: 31 · **Open issues**: 45 · **Contributors**: 15
+- **Stars**: 739 · **Forks**: 31 · **Open issues**: 45 · **Contributors**: 15
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **35,007** lines of code across **81** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 2 | 11 | 0 | 1 | 0 | 57 |
-| last60d | 2026-10-01 | 3 | 14 | 0 | 2 | 0 | 61 |
-| 90d | 2026-09-01 | 8 | 19 | 0 | 5 | 0 | 75 |
-| last180d | 2026-06-03 | 11 | 31 | 0 | 12 | 0 | 108 |
-| 360d | 2025-12-05 | 25 | 44 | 0 | 28 | 0 | 227 |
-| last720d | 2024-12-10 | 45 | 52 | 0 | 45 | 0 | 414 |
+| 30d | 2026-11-01 | 2 | 11 | 0 | 1 | 0 | 57 |
+| last60d | 2026-10-02 | 3 | 14 | 0 | 2 | 0 | 61 |
+| 90d | 2026-09-02 | 8 | 18 | 0 | 5 | 0 | 75 |
+| last180d | 2026-06-04 | 11 | 31 | 0 | 12 | 0 | 108 |
+| 360d | 2025-12-06 | 25 | 44 | 0 | 28 | 0 | 227 |
+| last720d | 2024-12-11 | 45 | 52 | 0 | 45 | 0 | 414 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for treemd lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:50:26Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:25:08Z._
