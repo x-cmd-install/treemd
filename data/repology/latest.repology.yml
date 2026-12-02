@@ -1,23 +1,11 @@
-- repo: pkgsrc_2026_3
-  srcname: textproc/treemd
-  binname: treemd
-  visiblename: textproc/treemd
-  version: 0.9.1
-  origversion: null
-  status: outdated
-  summary: TUI/CLI markdown navigator with tree-based structural navigation
-  maintainers:
-    - pin@netbsd.org
-  categories:
-    - textproc
 - repo: arch
   subrepo: extra
   srcname: treemd
   binname: treemd
   visiblename: treemd
-  version: 0.10.0
-  origversion: 0.10.0-1
-  status: outdated
+  version: 0.12.0
+  origversion: 0.12.0-1
+  status: newest
   summary: A markdown navigator with tree-based structural navigation
   licenses:
     - MIT
@@ -25,9 +13,9 @@
   srcname: sysutils/treemd
   binname: treemd
   visiblename: sysutils/treemd
-  version: 0.10.0
+  version: 0.12.0
   origversion: null
-  status: outdated
+  status: newest
   summary: TUI/CLI markdown navigator with tree-based structural navigation
   maintainers:
     - nivit@freebsd.org
@@ -36,7 +24,7 @@
 - repo: homebrew
   srcname: treemd
   visiblename: treemd
-  version: 0.11.0
+  version: 0.12.0
   origversion: null
   status: newest
   summary: TUI and CLI dual pane markdown viewer
@@ -63,9 +51,9 @@
   srcname: treemd
   binname: treemd
   visiblename: treemd
-  version: 0.10.0
-  origversion: 0.10.0-1
-  status: outdated
+  version: 0.12.0
+  origversion: 0.12.0-1
+  status: newest
   summary: A markdown navigator with tree-based structural navigation
   licenses:
     - MIT
@@ -74,9 +62,9 @@
   srcname: treemd
   binname: treemd
   visiblename: treemd
-  version: 0.10.0
-  origversion: 0.10.0-1
-  status: outdated
+  version: 0.12.0
+  origversion: 0.12.0-1
+  status: newest
   summary: A markdown navigator with tree-based structural navigation
   licenses:
     - MIT
@@ -107,21 +95,10 @@
   visiblename: treemd
   version: 0.11.0
   origversion: null
-  status: newest
+  status: outdated
   summary: TUI/CLI markdown navigator with tree-based structural navigation
   maintainers:
     - yiyu@yiyuzhou.io
-  licenses:
-    - MIT
-- repo: parabola
-  subrepo: extra
-  srcname: treemd
-  binname: treemd
-  visiblename: treemd
-  version: 0.10.0
-  origversion: 0.10.0-1
-  status: outdated
-  summary: A markdown navigator with tree-based structural navigation
   licenses:
     - MIT
 - repo: pkgsrc_2026_2
@@ -136,13 +113,25 @@
     - pin@netbsd.org
   categories:
     - textproc
+- repo: pkgsrc_2026_3
+  srcname: textproc/treemd
+  binname: treemd
+  visiblename: textproc/treemd
+  version: 0.9.1
+  origversion: null
+  status: outdated
+  summary: TUI/CLI markdown navigator with tree-based structural navigation
+  maintainers:
+    - pin@netbsd.org
+  categories:
+    - textproc
 - repo: pkgsrc_current
   srcname: textproc/treemd
   binname: treemd
   visiblename: textproc/treemd
   version: 0.11.0
   origversion: null
-  status: newest
+  status: outdated
   summary: TUI/CLI markdown navigator with tree-based structural navigation
   maintainers:
     - pin@netbsd.org
