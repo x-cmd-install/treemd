@@ -47,12 +47,12 @@ Total: **35,007** lines of code across **81** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 2 | 11 | 0 | 1 | 0 | 57 |
-| last60d | 2026-10-02 | 3 | 14 | 0 | 2 | 0 | 61 |
-| 90d | 2026-09-02 | 8 | 18 | 0 | 5 | 0 | 75 |
-| last180d | 2026-06-04 | 11 | 31 | 0 | 12 | 0 | 108 |
-| 360d | 2025-12-06 | 25 | 44 | 0 | 28 | 0 | 227 |
-| last720d | 2024-12-11 | 45 | 52 | 0 | 45 | 0 | 414 |
+| 30d | 2026-11-02 | 2 | 10 | 0 | 1 | 0 | 57 |
+| last60d | 2026-10-03 | 3 | 14 | 0 | 2 | 0 | 61 |
+| 90d | 2026-09-03 | 8 | 18 | 0 | 5 | 0 | 75 |
+| last180d | 2026-06-05 | 11 | 31 | 0 | 12 | 0 | 108 |
+| 360d | 2025-12-07 | 23 | 44 | 0 | 21 | 0 | 227 |
+| last720d | 2024-12-12 | 45 | 52 | 0 | 45 | 0 | 414 |
 
 ## Release assets
 
@@ -74,6 +74,16 @@ Total: **35,007** lines of code across **81** files in the top 5 languages.
 | [treemd-x86_64-unknown-linux-musl.sha256](https://github.com/Epistates/treemd/releases/download/v0.12.0/treemd-x86_64-unknown-linux-musl.sha256) | 99 B | `native/linux/x64/musl` |
 | [treemd-x86_64-unknown-linux-musl.tar.gz](https://github.com/Epistates/treemd/releases/download/v0.12.0/treemd-x86_64-unknown-linux-musl.tar.gz) | 5.5 MiB | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **13** distros on [repology.org](https://repology.org/project/treemd). **5** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.12.0` | ✅ latest |
+| Homebrew | `0.12.0` | ✅ latest |
+| Nix unstable | `0.11.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for treemd lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `treemd` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -83,4 +93,4 @@ Install metadata for treemd lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:25:08Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T21:32:00Z._
