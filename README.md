@@ -14,11 +14,11 @@ x install treemd
 
 ## Code insight
 
-Total: **35,007** lines of code across **81** files in the top 5 languages.
+Total: **35,002** lines of code across **81** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 34,744 | 2,641 | 4,158 | 64 |
+| Rust | 34,739 | 2,641 | 4,157 | 64 |
 | Sh | 156 | 56 | 26 | 3 |
 | Toml | 107 | 56 | 33 | 2 |
 | Markdown | 0 | 3,236 | 1,043 | 11 |
@@ -32,27 +32,27 @@ Total: **35,007** lines of code across **81** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.12.0` (2026-11-29)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-08
 - **Assets in release**: 15
 
 ## Popularity
 
-- **Stars**: 741 · **Forks**: 31 · **Open issues**: 45 · **Contributors**: 15
+- **Stars**: 743 · **Forks**: 31 · **Open issues**: 45 · **Contributors**: 15
 
 ## Totals (cumulative)
 
-- **Releases**: 45 · **Merged PRs**: 53 · **Open PRs**: 0 · **Closed issues**: 45 · **Open issues**: 0 · **Commits**: 415
+- **Releases**: 45 · **Merged PRs**: 56 · **Open PRs**: 0 · **Closed issues**: 45 · **Open issues**: 0 · **Commits**: 418
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 2 | 11 | 0 | 0 | 0 | 58 |
-| last60d | 2026-10-07 | 3 | 15 | 0 | 2 | 0 | 62 |
-| 90d | 2026-09-07 | 8 | 19 | 0 | 4 | 0 | 66 |
-| last180d | 2026-06-09 | 10 | 32 | 0 | 12 | 0 | 109 |
-| 360d | 2025-12-11 | 22 | 43 | 0 | 21 | 0 | 172 |
-| last720d | 2024-12-16 | 45 | 53 | 0 | 45 | 0 | 415 |
+| 30d | 2026-11-09 | 2 | 14 | 0 | 0 | 0 | 61 |
+| last60d | 2026-10-10 | 3 | 18 | 0 | 2 | 0 | 65 |
+| 90d | 2026-09-10 | 8 | 19 | 0 | 2 | 0 | 69 |
+| last180d | 2026-06-12 | 10 | 35 | 0 | 12 | 0 | 112 |
+| 360d | 2025-12-14 | 18 | 45 | 0 | 19 | 0 | 175 |
+| last720d | 2024-12-19 | 45 | 56 | 0 | 45 | 0 | 418 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for treemd lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:32:57Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:21:47Z._
