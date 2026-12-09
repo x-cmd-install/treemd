@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 729,
       "digest": "sha256:46f644566bdede5f8384487ad98db301a470089728517a7288f78dbf1c075890",
-      "download_count": 13,
+      "download_count": 16,
       "created_at": "2026-11-29T22:15:44Z",
       "updated_at": "2026-11-29T22:15:44Z",
       "browser_download_url": "https://github.com/Epistates/treemd/releases/download/v0.12.0/SHA256SUMS"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 94,
       "digest": "sha256:85db5f4611ead16442303d32c561f39fd9c4bb70a2f664c3433a07af36bcd0b8",
-      "download_count": 3,
+      "download_count": 6,
       "created_at": "2026-11-29T22:15:44Z",
       "updated_at": "2026-11-29T22:15:44Z",
       "browser_download_url": "https://github.com/Epistates/treemd/releases/download/v0.12.0/treemd-aarch64-apple-darwin.sha256"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 4809683,
       "digest": "sha256:adae6043d2c00d05c11866b6956b0663c7956a438e88ae2301fc31da0627b3a7",
-      "download_count": 15,
+      "download_count": 23,
       "created_at": "2026-11-29T22:15:44Z",
       "updated_at": "2026-11-29T22:15:45Z",
       "browser_download_url": "https://github.com/Epistates/treemd/releases/download/v0.12.0/treemd-aarch64-apple-darwin.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 99,
       "digest": "sha256:094f36c79b38aa95dadbca39dfa13ef5de9dab25ffc5d59157a55e1303b26a15",
-      "download_count": 3,
+      "download_count": 5,
       "created_at": "2026-11-29T22:15:44Z",
       "updated_at": "2026-11-29T22:15:44Z",
       "browser_download_url": "https://github.com/Epistates/treemd/releases/download/v0.12.0/treemd-aarch64-unknown-linux-gnu.sha256"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 100,
       "digest": "sha256:089424c586d2afc4667fc491a7c5b95416e11915f3f1be74ce74234bae855090",
-      "download_count": 3,
+      "download_count": 6,
       "created_at": "2026-11-29T22:15:44Z",
       "updated_at": "2026-11-29T22:15:44Z",
       "browser_download_url": "https://github.com/Epistates/treemd/releases/download/v0.12.0/treemd-aarch64-unknown-linux-musl.sha256"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 5424138,
       "digest": "sha256:c8ce5155a24e41c399e5479c75c6a4e31372a8e257c058c19c0821614509b48f",
-      "download_count": 9,
+      "download_count": 13,
       "created_at": "2026-11-29T22:15:44Z",
       "updated_at": "2026-11-29T22:15:45Z",
       "browser_download_url": "https://github.com/Epistates/treemd/releases/download/v0.12.0/treemd-aarch64-unknown-linux-musl.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 93,
       "digest": "sha256:a8fad8b6fd48d8cba62e58274d8800e93a786b9860a3b2a0cb732849001c7780",
-      "download_count": 3,
+      "download_count": 5,
       "created_at": "2026-11-29T22:15:44Z",
       "updated_at": "2026-11-29T22:15:44Z",
       "browser_download_url": "https://github.com/Epistates/treemd/releases/download/v0.12.0/treemd-x86_64-apple-darwin.sha256"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 5163988,
       "digest": "sha256:1c50eee3cd8aeee373bd4a5258e18a6f32b0de46441e78cf6bb1ffb00e968a72",
-      "download_count": 11,
+      "download_count": 17,
       "created_at": "2026-11-29T22:15:44Z",
       "updated_at": "2026-11-29T22:15:45Z",
       "browser_download_url": "https://github.com/Epistates/treemd/releases/download/v0.12.0/treemd-x86_64-apple-darwin.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 100,
       "digest": "sha256:9eb747e5e456edbf078d59aa54382dfba76586d7acee85935085887ffa7df9fa",
-      "download_count": 3,
+      "download_count": 5,
       "created_at": "2026-11-29T22:15:44Z",
       "updated_at": "2026-11-29T22:15:44Z",
       "browser_download_url": "https://github.com/Epistates/treemd/releases/download/v0.12.0/treemd-x86_64-pc-windows-msvc.exe.sha256"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 3535179,
       "digest": "sha256:64510ba0d312135160211095363348006fd37972539a41652fd777f10b5314f4",
-      "download_count": 12,
+      "download_count": 18,
       "created_at": "2026-11-29T22:15:44Z",
       "updated_at": "2026-11-29T22:15:45Z",
       "browser_download_url": "https://github.com/Epistates/treemd/releases/download/v0.12.0/treemd-x86_64-pc-windows-msvc.exe.zip"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 98,
       "digest": "sha256:49276659c6e17ee0890a913d957485e665dcd0557d05f66bc043a2fdbdd48fb2",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-11-29T22:15:44Z",
       "updated_at": "2026-11-29T22:15:44Z",
       "browser_download_url": "https://github.com/Epistates/treemd/releases/download/v0.12.0/treemd-x86_64-unknown-linux-gnu.sha256"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 5625006,
       "digest": "sha256:35f0551b1f16f11f46be34b416443a60a1be0b02974e3fb0247d0cad123dd797",
-      "download_count": 26,
+      "download_count": 44,
       "created_at": "2026-11-29T22:15:44Z",
       "updated_at": "2026-11-29T22:15:45Z",
       "browser_download_url": "https://github.com/Epistates/treemd/releases/download/v0.12.0/treemd-x86_64-unknown-linux-gnu.tar.gz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 99,
       "digest": "sha256:4c32812a67a4dd72166496db5399d03a4501c8a0b3ad4e8e0643b21f616bed3a",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-11-29T22:15:44Z",
       "updated_at": "2026-11-29T22:15:44Z",
       "browser_download_url": "https://github.com/Epistates/treemd/releases/download/v0.12.0/treemd-x86_64-unknown-linux-musl.sha256"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 5723554,
       "digest": "sha256:0cdbb329fe8e9f4c09855c04404fa529a1d469ae1dcd5edd3cebba99e9f0d9c1",
-      "download_count": 33,
+      "download_count": 43,
       "created_at": "2026-11-29T22:15:44Z",
       "updated_at": "2026-11-29T22:15:45Z",
       "browser_download_url": "https://github.com/Epistates/treemd/releases/download/v0.12.0/treemd-x86_64-unknown-linux-musl.tar.gz"
