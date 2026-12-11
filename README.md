@@ -14,14 +14,14 @@ x install treemd
 
 ## Code insight
 
-Total: **35,002** lines of code across **81** files in the top 5 languages.
+Total: **36,883** lines of code across **82** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 34,739 | 2,641 | 4,157 | 64 |
+| Rust | 36,620 | 2,685 | 4,332 | 65 |
 | Sh | 156 | 56 | 26 | 3 |
 | Toml | 107 | 56 | 33 | 2 |
-| Markdown | 0 | 3,236 | 1,043 | 11 |
+| Markdown | 0 | 3,276 | 1,056 | 11 |
 | Text | 0 | 7 | 0 | 1 |
 
 ## Source
@@ -32,27 +32,27 @@ Total: **35,002** lines of code across **81** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.12.0` (2026-11-29)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-11
 - **Assets in release**: 15
 
 ## Popularity
 
-- **Stars**: 743 · **Forks**: 31 · **Open issues**: 45 · **Contributors**: 15
+- **Stars**: 744 · **Forks**: 31 · **Open issues**: 45 · **Contributors**: 15
 
 ## Totals (cumulative)
 
-- **Releases**: 45 · **Merged PRs**: 57 · **Open PRs**: 0 · **Closed issues**: 45 · **Open issues**: 0 · **Commits**: 419
+- **Releases**: 45 · **Merged PRs**: 57 · **Open PRs**: 0 · **Closed issues**: 45 · **Open issues**: 0 · **Commits**: 430
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 2 | 15 | 0 | 0 | 0 | 62 |
-| last60d | 2026-10-11 | 3 | 19 | 0 | 2 | 0 | 66 |
-| 90d | 2026-09-11 | 7 | 20 | 0 | 2 | 0 | 70 |
-| last180d | 2026-06-13 | 10 | 36 | 0 | 12 | 0 | 113 |
-| 360d | 2025-12-15 | 18 | 46 | 0 | 19 | 0 | 176 |
-| last720d | 2024-12-20 | 45 | 57 | 0 | 45 | 0 | 419 |
+| 30d | 2026-11-11 | 2 | 15 | 0 | 0 | 0 | 73 |
+| last60d | 2026-10-12 | 3 | 19 | 0 | 2 | 0 | 77 |
+| 90d | 2026-09-12 | 7 | 20 | 0 | 2 | 0 | 81 |
+| last180d | 2026-06-14 | 10 | 36 | 0 | 12 | 0 | 124 |
+| 360d | 2025-12-16 | 18 | 46 | 0 | 19 | 0 | 187 |
+| last720d | 2024-12-21 | 45 | 57 | 0 | 45 | 0 | 430 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for treemd lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:28:02Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:41:58Z._
