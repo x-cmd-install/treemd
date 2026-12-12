@@ -90,12 +90,23 @@
     - yiyu@yiyuzhou.io
   licenses:
     - MIT
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: treemd
   visiblename: treemd
   version: 0.11.0
   origversion: null
   status: outdated
+  summary: TUI/CLI markdown navigator with tree-based structural navigation
+  maintainers:
+    - yiyu@yiyuzhou.io
+  licenses:
+    - MIT
+- repo: nix_unstable
+  srcname: treemd
+  visiblename: treemd
+  version: 0.12.0
+  origversion: null
+  status: newest
   summary: TUI/CLI markdown navigator with tree-based structural navigation
   maintainers:
     - yiyu@yiyuzhou.io
@@ -129,9 +140,9 @@
   srcname: textproc/treemd
   binname: treemd
   visiblename: textproc/treemd
-  version: 0.11.0
+  version: 0.12.0
   origversion: null
-  status: outdated
+  status: newest
   summary: TUI/CLI markdown navigator with tree-based structural navigation
   maintainers:
     - pin@netbsd.org
