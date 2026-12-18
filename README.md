@@ -47,12 +47,12 @@ Total: **38,696** lines of code across **88** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 2 | 15 | 2 | 0 | 1 | 97 |
-| last60d | 2026-10-18 | 4 | 20 | 2 | 2 | 1 | 105 |
-| 90d | 2026-09-18 | 4 | 23 | 2 | 2 | 1 | 108 |
-| last180d | 2026-06-20 | 11 | 39 | 2 | 12 | 1 | 154 |
-| 360d | 2025-12-22 | 18 | 49 | 2 | 16 | 1 | 217 |
-| last720d | 2024-12-27 | 46 | 60 | 2 | 45 | 1 | 460 |
+| 30d | 2026-11-18 | 2 | 13 | 2 | 0 | 1 | 97 |
+| last60d | 2026-10-19 | 3 | 20 | 2 | 2 | 1 | 105 |
+| 90d | 2026-09-19 | 4 | 23 | 2 | 2 | 1 | 108 |
+| last180d | 2026-06-21 | 11 | 39 | 2 | 11 | 1 | 154 |
+| 360d | 2025-12-23 | 18 | 49 | 2 | 16 | 1 | 217 |
+| last720d | 2024-12-28 | 46 | 60 | 2 | 45 | 1 | 460 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for treemd lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T08:08:58Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:13:24Z._
