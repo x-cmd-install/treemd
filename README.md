@@ -37,22 +37,22 @@ Total: **43,218** lines of code across **88** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 760 · **Forks**: 32 · **Open issues**: 47 · **Contributors**: 16
+- **Stars**: 762 · **Forks**: 32 · **Open issues**: 47 · **Contributors**: 16
 
 ## Totals (cumulative)
 
-- **Releases**: 48 · **Merged PRs**: 65 · **Open PRs**: 1 · **Closed issues**: 47 · **Open issues**: 0 · **Commits**: 467
+- **Releases**: 48 · **Merged PRs**: 65 · **Open PRs**: 3 · **Closed issues**: 47 · **Open issues**: 0 · **Commits**: 467
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 4 | 18 | 1 | 2 | 0 | 100 |
-| last60d | 2026-10-24 | 5 | 25 | 1 | 4 | 0 | 110 |
-| 90d | 2026-09-24 | 6 | 27 | 1 | 4 | 0 | 113 |
-| last180d | 2026-06-26 | 13 | 44 | 1 | 13 | 0 | 156 |
-| 360d | 2025-12-28 | 20 | 54 | 1 | 18 | 0 | 222 |
-| last720d | 2025-01-02 | 48 | 65 | 1 | 47 | 0 | 467 |
+| 30d | 2026-11-24 | 4 | 18 | 3 | 2 | 0 | 100 |
+| last60d | 2026-10-25 | 5 | 25 | 3 | 4 | 0 | 110 |
+| 90d | 2026-09-25 | 6 | 27 | 3 | 4 | 0 | 113 |
+| last180d | 2026-06-27 | 13 | 44 | 3 | 13 | 0 | 156 |
+| 360d | 2025-12-29 | 20 | 54 | 3 | 18 | 0 | 222 |
+| last720d | 2025-01-03 | 48 | 65 | 3 | 47 | 0 | 467 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for treemd lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:07:59Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:05:38Z._
