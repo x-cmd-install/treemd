@@ -14,14 +14,14 @@ x install treemd
 
 ## 代码洞察
 
-合计: **43,218** 行代码（覆盖前 5 种语言、共 **88** 个文件）。
+合计: **44,130** 行代码（覆盖前 5 种语言、共 **91** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 42,710 | 2,589 | 4,403 | 79 |
+| Rust | 43,611 | 2,605 | 4,454 | 82 |
 | Sh | 156 | 56 | 26 | 3 |
-| Toml | 148 | 63 | 39 | 3 |
-| Python | 94 | 6 | 7 | 2 |
+| Toml | 150 | 64 | 39 | 3 |
+| Python | 101 | 8 | 7 | 2 |
 | JavaScript | 71 | 4 | 4 | 1 |
 
 ## 源代码
@@ -31,8 +31,8 @@ x install treemd
 
 ## 发布
 
-- **最新版本**: `v0.15.0` (2026-12-21)
-- **最近提交**: 2026-12-21
+- **最新版本**: `v0.16.0` (2027-01-01)
+- **最近提交**: 2027-01-01
 - **Release 含资产**: 15 个
 
 ## 流行度
@@ -41,38 +41,38 @@ x install treemd
 
 ## 累计统计
 
-- **发布数**: 48 · **已合并 PR**: 65 · **开放 PR**: 3 · **已关闭 issue**: 47 · **开放 issue**: 0 · **提交数**: 467
+- **发布数**: 49 · **已合并 PR**: 69 · **开放 PR**: 0 · **已关闭 issue**: 47 · **开放 issue**: 0 · **提交数**: 475
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 3 | 13 | 3 | 2 | 0 | 51 |
-| last60d | 2026-11-02 | 5 | 23 | 3 | 3 | 0 | 108 |
-| 90d | 2026-10-03 | 6 | 27 | 3 | 4 | 0 | 112 |
-| last180d | 2026-07-05 | 13 | 44 | 3 | 13 | 0 | 156 |
-| 360d | 2026-01-06 | 19 | 54 | 3 | 18 | 0 | 217 |
-| last720d | 2025-01-11 | 48 | 65 | 3 | 47 | 0 | 467 |
+| 30d | 2026-12-03 | 4 | 16 | 0 | 2 | 0 | 56 |
+| last60d | 2026-11-03 | 6 | 27 | 0 | 3 | 0 | 113 |
+| 90d | 2026-10-04 | 7 | 31 | 0 | 4 | 0 | 117 |
+| last180d | 2026-07-06 | 14 | 48 | 0 | 13 | 0 | 161 |
+| 360d | 2026-01-07 | 20 | 58 | 0 | 18 | 0 | 222 |
+| last720d | 2025-01-12 | 49 | 69 | 0 | 47 | 0 | 475 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [SHA256SUMS](https://github.com/Epistates/treemd/releases/download/v0.15.0/SHA256SUMS) | 729 B | `other` |
-| [treemd-aarch64-apple-darwin.sha256](https://github.com/Epistates/treemd/releases/download/v0.15.0/treemd-aarch64-apple-darwin.sha256) | 94 B | `native/darwin/arm64` |
-| [treemd-aarch64-apple-darwin.tar.gz](https://github.com/Epistates/treemd/releases/download/v0.15.0/treemd-aarch64-apple-darwin.tar.gz) | 5.6 MiB | `native/darwin/arm64` |
-| [treemd-aarch64-unknown-linux-gnu.sha256](https://github.com/Epistates/treemd/releases/download/v0.15.0/treemd-aarch64-unknown-linux-gnu.sha256) | 99 B | `native/linux/arm64/glibc` |
-| [treemd-aarch64-unknown-linux-gnu.tar.gz](https://github.com/Epistates/treemd/releases/download/v0.15.0/treemd-aarch64-unknown-linux-gnu.tar.gz) | 6.2 MiB | `native/linux/arm64/glibc` |
-| [treemd-aarch64-unknown-linux-musl.sha256](https://github.com/Epistates/treemd/releases/download/v0.15.0/treemd-aarch64-unknown-linux-musl.sha256) | 100 B | `native/linux/arm64/musl` |
-| [treemd-aarch64-unknown-linux-musl.tar.gz](https://github.com/Epistates/treemd/releases/download/v0.15.0/treemd-aarch64-unknown-linux-musl.tar.gz) | 6.2 MiB | `native/linux/arm64/musl` |
-| [treemd-x86_64-apple-darwin.sha256](https://github.com/Epistates/treemd/releases/download/v0.15.0/treemd-x86_64-apple-darwin.sha256) | 93 B | `native/darwin/x64` |
-| [treemd-x86_64-apple-darwin.tar.gz](https://github.com/Epistates/treemd/releases/download/v0.15.0/treemd-x86_64-apple-darwin.tar.gz) | 6.1 MiB | `native/darwin/x64` |
-| [treemd-x86_64-pc-windows-msvc.exe.sha256](https://github.com/Epistates/treemd/releases/download/v0.15.0/treemd-x86_64-pc-windows-msvc.exe.sha256) | 100 B | `native/win/x64` |
-| [treemd-x86_64-pc-windows-msvc.exe.zip](https://github.com/Epistates/treemd/releases/download/v0.15.0/treemd-x86_64-pc-windows-msvc.exe.zip) | 4.3 MiB | `native/win/x64` |
-| [treemd-x86_64-unknown-linux-gnu.sha256](https://github.com/Epistates/treemd/releases/download/v0.15.0/treemd-x86_64-unknown-linux-gnu.sha256) | 98 B | `native/linux/x64/glibc` |
-| [treemd-x86_64-unknown-linux-gnu.tar.gz](https://github.com/Epistates/treemd/releases/download/v0.15.0/treemd-x86_64-unknown-linux-gnu.tar.gz) | 6.5 MiB | `native/linux/x64/glibc` |
-| [treemd-x86_64-unknown-linux-musl.sha256](https://github.com/Epistates/treemd/releases/download/v0.15.0/treemd-x86_64-unknown-linux-musl.sha256) | 99 B | `native/linux/x64/musl` |
-| [treemd-x86_64-unknown-linux-musl.tar.gz](https://github.com/Epistates/treemd/releases/download/v0.15.0/treemd-x86_64-unknown-linux-musl.tar.gz) | 6.6 MiB | `native/linux/x64/musl` |
+| [SHA256SUMS](https://github.com/Epistates/treemd/releases/download/v0.16.0/SHA256SUMS) | 729 B | `other` |
+| [treemd-aarch64-apple-darwin.sha256](https://github.com/Epistates/treemd/releases/download/v0.16.0/treemd-aarch64-apple-darwin.sha256) | 94 B | `native/darwin/arm64` |
+| [treemd-aarch64-apple-darwin.tar.gz](https://github.com/Epistates/treemd/releases/download/v0.16.0/treemd-aarch64-apple-darwin.tar.gz) | 5.9 MiB | `native/darwin/arm64` |
+| [treemd-aarch64-unknown-linux-gnu.sha256](https://github.com/Epistates/treemd/releases/download/v0.16.0/treemd-aarch64-unknown-linux-gnu.sha256) | 99 B | `native/linux/arm64/glibc` |
+| [treemd-aarch64-unknown-linux-gnu.tar.gz](https://github.com/Epistates/treemd/releases/download/v0.16.0/treemd-aarch64-unknown-linux-gnu.tar.gz) | 6.6 MiB | `native/linux/arm64/glibc` |
+| [treemd-aarch64-unknown-linux-musl.sha256](https://github.com/Epistates/treemd/releases/download/v0.16.0/treemd-aarch64-unknown-linux-musl.sha256) | 100 B | `native/linux/arm64/musl` |
+| [treemd-aarch64-unknown-linux-musl.tar.gz](https://github.com/Epistates/treemd/releases/download/v0.16.0/treemd-aarch64-unknown-linux-musl.tar.gz) | 6.5 MiB | `native/linux/arm64/musl` |
+| [treemd-x86_64-apple-darwin.sha256](https://github.com/Epistates/treemd/releases/download/v0.16.0/treemd-x86_64-apple-darwin.sha256) | 93 B | `native/darwin/x64` |
+| [treemd-x86_64-apple-darwin.tar.gz](https://github.com/Epistates/treemd/releases/download/v0.16.0/treemd-x86_64-apple-darwin.tar.gz) | 6.4 MiB | `native/darwin/x64` |
+| [treemd-x86_64-pc-windows-msvc.exe.sha256](https://github.com/Epistates/treemd/releases/download/v0.16.0/treemd-x86_64-pc-windows-msvc.exe.sha256) | 100 B | `native/win/x64` |
+| [treemd-x86_64-pc-windows-msvc.exe.zip](https://github.com/Epistates/treemd/releases/download/v0.16.0/treemd-x86_64-pc-windows-msvc.exe.zip) | 4.5 MiB | `native/win/x64` |
+| [treemd-x86_64-unknown-linux-gnu.sha256](https://github.com/Epistates/treemd/releases/download/v0.16.0/treemd-x86_64-unknown-linux-gnu.sha256) | 98 B | `native/linux/x64/glibc` |
+| [treemd-x86_64-unknown-linux-gnu.tar.gz](https://github.com/Epistates/treemd/releases/download/v0.16.0/treemd-x86_64-unknown-linux-gnu.tar.gz) | 6.9 MiB | `native/linux/x64/glibc` |
+| [treemd-x86_64-unknown-linux-musl.sha256](https://github.com/Epistates/treemd/releases/download/v0.16.0/treemd-x86_64-unknown-linux-musl.sha256) | 99 B | `native/linux/x64/musl` |
+| [treemd-x86_64-unknown-linux-musl.tar.gz](https://github.com/Epistates/treemd/releases/download/v0.16.0/treemd-x86_64-unknown-linux-musl.tar.gz) | 7.0 MiB | `native/linux/x64/musl` |
 
 ## 改进这些数据
 
@@ -83,4 +83,4 @@ treemd 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/270101.yml` · 2027-01-01T06:44:36Z._
+_数据快照: `data/card/270102.yml` · 2027-01-02T06:00:13Z._
