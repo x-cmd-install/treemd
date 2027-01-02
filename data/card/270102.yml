@@ -1,0 +1,145 @@
+about:
+  description: "A terminal markdown viewer. Browse a document by its outline in the TUI, or query its sections from the CLI with a jq-like language."
+  license: MIT
+  homepage: 
+  head: 070fac2
+  archived: false
+  latestVersion: "v0.16.0"
+  latestRelease: "v0.16.0"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T05:59:49Z
+timeline:
+  created: 2025-11-08
+  lastCommit: 2027-01-01
+  lastVersion: 2027-01-01
+  lastRelease: 2027-01-01
+  lastPrerelease: 
+popularity:
+  star: 766
+  watcher: 3
+  fork: 33
+  release: 49
+  contributor: 16
+  pullRequest: 95
+  issue: 47
+language:
+  Rust: 2055885
+  Just: 8423
+  Shell: 7928
+  HTML: 6164
+  Python: 4439
+  JavaScript: 4063
+totalBytes: 2086902
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 4
+    mergedPR: 16
+    openPR: 0
+    closedIssue: 2
+    openIssue: 0
+    commit: 56
+  last60d:
+    since: 2026-11-03
+    release: 6
+    mergedPR: 27
+    openPR: 0
+    closedIssue: 3
+    openIssue: 0
+    commit: 113
+  last90d:
+    since: 2026-10-04
+    release: 7
+    mergedPR: 31
+    openPR: 0
+    closedIssue: 4
+    openIssue: 0
+    commit: 117
+  last180d:
+    since: 2026-07-06
+    release: 14
+    mergedPR: 48
+    openPR: 0
+    closedIssue: 13
+    openIssue: 0
+    commit: 161
+  last360d:
+    since: 2026-01-07
+    release: 20
+    mergedPR: 58
+    openPR: 0
+    closedIssue: 18
+    openIssue: 0
+    commit: 222
+  last720d:
+    since: 2025-01-12
+    release: 49
+    mergedPR: 69
+    openPR: 0
+    closedIssue: 47
+    openIssue: 0
+    commit: 475
+total:
+  release: 49
+  mergedPR: 69
+  openPR: 0
+  closedIssue: 47
+  openIssue: 0
+  commit: 475
+---
+path: /home/runner/.x-repo/github.com/Epistates/treemd
+collectedAt: 2027-01-02T05:59:51Z
+loc:
+  Rust:
+    code: 43611
+    comments: 2605
+    blanks: 4454
+    files: 82
+  Sh:
+    code: 156
+    comments: 56
+    blanks: 26
+    files: 3
+  Toml:
+    code: 150
+    comments: 64
+    blanks: 39
+    files: 3
+  Python:
+    code: 101
+    comments: 8
+    blanks: 7
+    files: 2
+  JavaScript:
+    code: 71
+    comments: 4
+    blanks: 4
+    files: 1
+  Html:
+    code: 34
+    comments: 1
+    blanks: 0
+    files: 1
+  Json:
+    code: 7
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 3765
+    blanks: 1208
+    files: 15
+  Text:
+    code: 0
+    comments: 7
+    blanks: 0
+    files: 1
+total:
+  code: 44918
+  comments: 10666
+  blanks: 6341
+  files: 109
+---
+
+---
